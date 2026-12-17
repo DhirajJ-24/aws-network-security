@@ -21,3 +21,8 @@ output "nat_public_ip" {
   description = "Public IP that app server traffic comes from"
   value       = aws_eip.nat.public_ip
 }
+
+output "peering_status" {
+  description = "Should be active"
+  value       = aws_vpc_peering_connection.app_data.accept_status
+}
