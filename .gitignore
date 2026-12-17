@@ -1,0 +1,13 @@
+# Terraform's downloaded providers
+.terraform/
+
+# State files, which can contain secrets
+*.tfstate
+*.tfstate.*
+
+# Saved plans and real input values
+*.tfplan
+*.tfvars
+
+# macOS
+.DS_Store
