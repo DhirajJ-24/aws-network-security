@@ -9,3 +9,15 @@ variable "project_name" {
   type        = string
   default     = "aws-network-security"
 }
+
+variable "app_vpc_cidr" {
+  description = "IP range for the app VPC"
+  type        = string
+  default     = "10.10.0.0/16"
+}
+
+variable "data_vpc_cidr" {
+  description = "IP range for the data VPC"
+  type        = string
+  default     = "10.20.0.0/16"
+}
