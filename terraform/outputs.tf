@@ -16,3 +16,8 @@ output "subnets" {
     }
   }
 }
+
+output "nat_public_ip" {
+  description = "Public IP that app server traffic comes from"
+  value       = aws_eip.nat.public_ip
+}
